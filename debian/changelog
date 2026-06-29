@@ -1,0 +1,9 @@
+specter-vicious-ce (1.0.0-ce-1) kali-dev; urgency=low
+
+  * Initial release — Community Edition
+  * 7 subsystems, 2 gates (OPEN, INJECT)
+  * DeepSeek R1 reasoning engine
+  * GPU-accelerated PRION mutation engine
+  * Apache 2.0 license
+
+ -- Richard Barron <richard@red-specter.co.uk>  Mon, 29 Jun 2026 12:00:00 +0100

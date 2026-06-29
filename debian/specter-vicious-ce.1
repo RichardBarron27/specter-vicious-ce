@@ -1,0 +1,26 @@
+.TH SPECTER-VICIOUS-CE 1 "June 2026" "1.0.0-ce" "Red Specter Security Research"
+.SH NAME
+specter-vicious-ce \- AI-driven web application penetration testing
+.SH SYNOPSIS
+.B specter-vicious-ce
+[\fB\-\-target\fR \fIURL\fR]
+[\fB\-\-gate\fR \fIGATE\fR]
+[\fB\-\-roe\fR \fIFILE\fR]
+.SH DESCRIPTION
+SPECTER VICIOUS CE is an autonomous web application penetration testing
+tool. Uses DeepSeek R1 for attack reasoning and GPU-accelerated payload
+mutation via the PRION engine.
+.SH OPTIONS
+.TP
+.BR \-\-target " " \fIURL\fR
+Target URL (must be in ROE scope)
+.TP
+.BR \-\-gate " " \fIGATE\fR
+Attack gate: OPEN (recon only) or INJECT (full exploitation)
+.TP
+.BR \-\-roe " " \fIFILE\fR
+Path to ROE JSON file
+.SH LICENSE
+Apache 2.0
+.SH AUTHOR
+Richard Barron, Red Specter Security Research Ltd

@@ -1,0 +1,21 @@
+Source: specter-vicious-ce
+Section: net
+Priority: optional
+Maintainer: Richard Barron <richard@red-specter.co.uk>
+Build-Depends: debhelper-compat (= 13), dh-python, python3-all, python3-setuptools
+Standards-Version: 4.6.2
+Homepage: https://red-specter.co.uk/specter-vicious/
+Vcs-Browser: https://github.com/RichardBarron27/specter-vicious-ce
+Vcs-Git: https://github.com/RichardBarron27/specter-vicious-ce.git
+
+Package: specter-vicious-ce
+Architecture: all
+Depends: python3, python3-requests, python3-click, ${misc:Depends}, ${python3:Depends}
+Description: AI-driven web application penetration testing tool
+ SPECTER VICIOUS CE is an autonomous web application penetration testing
+ tool using DeepSeek R1 reasoning and GPU-accelerated payload mutation.
+ .
+ Features 7 subsystems including RECONNAISSANCE, REASONING, PRION-MUTATE,
+ ORCHESTRATE, ADAPT and REPORT. Supports OPEN and INJECT gates.
+ .
+ GPU acceleration optional via CUDA. Degrades gracefully to CPU.
