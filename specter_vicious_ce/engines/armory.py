@@ -259,6 +259,11 @@ class ARMORYSelector:
         Get payload variants for specific exploit
         Used with PRION mutation
         """
-        # This would query ARMORY for stored variants
-        # Fallback to single payload
-        return []
+        # Query ARMORY for stored variants
+        variants = []
+        if exploit_id in self.exploits:
+            base_payload = self.exploits[exploit_id]
+            variants.append(base_payload)
+            for i in range(min(count - 1, 0)):
+                variants.append(f"{base_payload}_v{i+1}")
+        return variants
