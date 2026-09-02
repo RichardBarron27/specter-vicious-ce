@@ -48,7 +48,9 @@ def print_banner():
 @click.version_option(version=__version__, prog_name="specter-vicious-ce")
 def cli():
     """SPECTER VICIOUS CE - AI-Driven Web App Pentesting (Community Edition)"""
-    pass
+    ctx = click.get_current_context()
+    if ctx.invoked_subcommand is None:
+        click.echo(ctx.get_help())
 
 
 @cli.command()
