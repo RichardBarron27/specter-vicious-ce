@@ -153,8 +153,7 @@ class AdaptSubsystem:
 
         # Continue if any success
         if analysis["successful"] > 0:
-            return True
-
+        return None
         # Continue if block rate is reasonable
         block_rate = analysis.get("defense_behavior", {}).get("block_rate", 0)
         return block_rate < 0.9

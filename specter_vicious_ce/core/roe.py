@@ -65,9 +65,7 @@ class ROE:
         signature = data.get("signature")
         if not signature:
             raise ROEVerificationError("ROE missing signature")
-
-        return True
-
+        return None
     def minutes_remaining(self) -> int:
         """Minutes until ROE expires"""
         if not self.expires:

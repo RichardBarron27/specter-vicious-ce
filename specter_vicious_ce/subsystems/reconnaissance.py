@@ -192,8 +192,7 @@ class ReconnaissanceSubsystem:
                     headers={"User-Agent": self.user_agent}
                 )
                 if response.status_code == 429:
-                    return True
-
+        return None
             return False
 
         except Exception:

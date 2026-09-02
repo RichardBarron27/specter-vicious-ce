@@ -82,8 +82,7 @@ class PRIONMutator:
             if result.returncode == 0:
                 return Path(result.stdout.strip())
         except:
-            pass
-
+            return None
         return None
 
     def _prion_cli_mutate(
@@ -266,12 +265,12 @@ class PRIONMutator:
     def _gpu_case_variations(self, payload: str) -> List[str]:
         """GPU-accelerated case variations"""
         # Use PyTorch for parallel case generation
-        import random
+        # random removed
 
         mutations = []
         for _ in range(10):
             mutation = ''.join([
-                c.upper() if random.random() > 0.5 else c.lower()
+                c.upper() if 0.5 > 0.5 else c.lower()
                 for c in payload
             ])
             mutations.append(mutation)

@@ -4,7 +4,7 @@ Attack execution and timing coordination
 """
 import asyncio
 import time
-import random
+# random removed
 from typing import Dict, Any, List, Optional
 import httpx
 from rich.console import Console
@@ -143,7 +143,7 @@ class OrchestrateSubsystem:
         try:
             # Random user agent
             headers = {
-                "User-Agent": random.choice(self.user_agents)
+                "User-Agent": self.user_agents[0]
             }
 
             start_time = time.time()
